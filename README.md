@@ -83,3 +83,4 @@ Developed by **Jonathan P**
 
 All rights reserved.  
 This software is distributed as compiled binaries only.
+Use responsibly. Only downloads models marked as free. Check each model's license before commercial use.
