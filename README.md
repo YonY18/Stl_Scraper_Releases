@@ -27,3 +27,18 @@ Go to the **Releases** section:
 👉 https://github.com/YonY18/Stl_Scraper_Releases/releases
 
 Download the latest:
+
+📢 Reporting Issues
+
+This repository is for releases only.
+
+If you encounter a bug or have a feature request,
+please contact the developer directly.
+
+👨‍💻 Author
+
+Developed by Jonathan P
+
+📜 License
+
+All rights reserved.
